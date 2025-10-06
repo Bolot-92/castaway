@@ -1,0 +1,327 @@
+body {
+    font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+    background-color: #191919;
+}
+
+.header {
+    height: 120px;
+    padding-top: 20px;
+}
+
+.container {
+    max-width: 1300px;
+    padding: 0 20px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav__link {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    color: #fff;
+    cursor: pointer;
+}
+
+.nav__link:hover {
+    color: #118da8;
+}
+
+.podcast__inner {
+    display: flex;
+    align-items: center;
+}
+
+.podcast__img {
+    position: relative;
+}
+
+.podcast__in {
+    position: absolute;
+    top: -25px;
+    left: -26px;
+}
+
+.podcast__blog {
+    display: flex;
+    flex-direction: column;
+    margin-left: 60px;
+}
+
+.podcast__title {
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 126%;
+    letter-spacing: 0.05em;
+    color: #fff;
+}
+
+.podcast__text {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 160%;
+    color: #fff;
+    padding-bottom: 16px;
+}
+
+.podcast__socials {
+    padding-top: 74px;
+}
+
+.podcast__social {
+    display: flex;
+    gap: 17px;
+}
+
+.episodes {
+    padding-top: 100px;
+}
+
+.episodes__inner {
+    display: flex;
+    justify-content: space-between;
+}
+
+.episodes__title > h2 {
+    font-weight: 400;
+    font-size: 64px;
+    letter-spacing: 0.05em;
+    color: #fff;
+}
+
+.btn {
+    width: 178px;
+    height: 51px;
+    font-weight: 400;
+    font-size: 17px;
+    color: #fff;
+    background-color: #118DA8;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.btn:hover {
+    background-color: #034f60;
+}
+
+
+.episodes__cards {
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+    max-width: 1300px;
+    height: 545px;
+    background-color: #000;
+    border-radius: 30px;
+}
+
+.episodes__img {
+    padding: 40px;
+    overflow: hidden;
+}
+
+.episodes__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 778px;
+    height: 465px;
+}
+
+.episode__about {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #fff;
+}
+
+.episode__text {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    color: #118da8;
+    
+}
+
+.episode__title {
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 110%;
+    letter-spacing: 0.04em;
+    color: #fff;
+}
+
+.episode__desc {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 150%;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.meet {
+    padding-top: 160px;
+}
+
+
+.meet__inner {
+    display: flex;
+    justify-content: space-between;
+}
+
+.meet__about {
+    padding-top: 148px;
+    width: 590px;
+    height: 448px;
+  
+}
+
+.meet__btn {
+    padding-top: 20px;
+    background: #118da8;
+    border-radius: 50%;
+    width: 112px;
+    height: 112px;
+}
+.meet__btn__img {
+    width: 108px;
+    height: 64px;
+    padding-bottom: 10px;
+}
+.meet__title {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #118da8;
+    padding-top: 20px;
+}
+.meet__subtitle {
+    font-weight: 400;
+    font-size: 65px;
+    line-height: 122%;
+    letter-spacing: 0.04em;
+    color: #fff;
+}
+.meet__info {
+    padding-top: 26px;
+    padding-bottom: 33px;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 150%;
+    color: rgba(255, 255, 255, 0.7);
+}
+.meet__info2 {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 150%;
+    color: rgba(255, 255, 255, 0.7);
+}
+.meet__image {
+    width: 650px;
+    height: 743px;
+}
+.meet__img {
+    border-radius: 12px;
+    width: 650px;
+    height: 743px;
+}
+
+.subscribe {
+    padding-top: 100px;
+}
+.subscribe__inner {
+    display: flex;
+    border-radius: 32px;
+    width: 1300px;
+    height: 387px;
+    background: #000;
+    gap: 60px;
+    position: relative;
+
+}
+
+.subscribe__in {
+    position: absolute;
+    bottom: -32px;
+    left: -35px;
+}
+.subscribe__about{
+    width: 642px;
+    height: 330px;
+    margin: 0 auto;
+    padding-top: 60px;
+    padding-left: 60px;
+
+    
+}
+.subscribe__title {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #118da8;
+}
+.subscribe__info {
+    font-weight: 400;
+    font-size: 72px;
+    line-height: 110%;
+    letter-spacing: 0.04em;
+    color: #fff;
+    
+}
+.subscribe__inputs {
+    padding: 60px 60px 75px 60px;
+}
+
+.subscribe__form {
+    width: 522px;
+    height: 252px;
+   
+}
+.subscribe__input {
+    border: 1px solid #191919;
+    border-radius: 6px;
+    width: 522px;
+    height: 82px;
+    background: #191919;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 120%;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 15px 15px;
+    
+    
+}
+.subscribe__input2 {
+    border: 1px solid #191919;
+    border-radius: 6px;
+    width: 522px;
+    height: 82px;
+    background: #191919;
+    margin: 20px 0 20px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 120%;
+    color: rgba(255, 255, 255, 0.7);
+    padding: 15px 15px;
+}
+.subscribe__btn {
+    border-radius: 6px;
+    width: 87px;
+    height: 48px;
+    background: #118da8;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 192%;
+    color: rgba(255, 255, 255, 0.7);
+}
